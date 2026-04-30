@@ -1,29 +1,42 @@
- # Virtual Environment - never push to GitHub
-venv/
-env/
+# 🛒 Amazon Sales Data Analysis
 
-# Python cache files
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+![Python](https://img.shields.io/badge/Python-3.13-blue?logo=python)
+![Pandas](https://img.shields.io/badge/Pandas-2.0-green?logo=pandas)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-3.7-orange)
+![Seaborn](https://img.shields.io/badge/Seaborn-0.12-purple)
+![Status](https://img.shields.io/badge/Status-Complete-brightgreen)
+![License](https://img.shields.io/badge/License-MIT-yellow)
 
-# Jupyter checkpoints
-.ipynb_checkpoints/
+---
 
-# VS Code settings
-.vscode/
+## 📌 Project Overview
 
-# Environment variables (secret keys)
-.env
-*.env
+This is an **end-to-end Data Analysis project** built on the Amazon Sales dataset.
+The goal is to extract actionable business insights from raw e-commerce transaction data using Python.
 
-# OS files
-Thumbs.db
-.DS_Store
+This project covers:
+- ✅ Data Loading & Exploration
+- ✅ Data Cleaning & Preprocessing
+- ✅ Exploratory Data Analysis (EDA)
+- ✅ Professional Visualizations (10+ charts)
+- ✅ Real Business Insights & Recommendations
+- ✅ Modular Python scripts (production-ready structure)
 
-# Large data files (optional - comment out if you want to include)
-# data/amazon.csv
+---
 
-# Keep cleaned data (we want this on GitHub)
-!data/amazon_cleaned.csv
+## 🎯 Business Questions Answered
+
+| # | Business Question |
+|---|-------------------|
+| 1 | Which month generates the highest revenue? |
+| 2 | Which states are the biggest markets? |
+| 3 | Which product categories perform best? |
+| 4 | What is the order cancellation rate? |
+| 5 | Which fulfillment method drives more revenue? |
+| 6 | What product sizes are most popular? |
+| 7 | Which day of the week has the most sales? |
+| 8 | How is revenue distributed across order values? |
+
+---
+
+## 📁 Project Structure
