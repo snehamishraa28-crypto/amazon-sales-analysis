@@ -1,0 +1,31 @@
+ # Virtual Environment - never push this to GitHub
+venv/
+env/
+.env
+
+# Python cache files - auto-generated, not needed
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# VS Code settings
+.vscode/
+
+# Data files (if large - optional)
+# data/*.csv
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Output files (optional - you may want to include these)
+# outputs/
+
+# Environment variables (IMPORTANT - contains secret API keys)
+.env
+*.env
