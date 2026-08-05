@@ -28,12 +28,16 @@ This project covers:
 
 | Metric | Result |
 |---|---|
-| Total Revenue | ₹[X] |
-| Best-Performing Month | [X] |
-| Top State (by revenue) | [X] |
-| Top Product Category | [X] |
-| Order Cancellation Rate | [X]% |
-| Best Day for Marketing | [X] |
+| Metric | Result |
+|---|---|
+| Total Revenue | ₹7.82 Crore (₹78,179,803.88) |
+| Total Orders | 120,229 |
+| Best-Performing Month | April 2022 — ₹2.03 Crore |
+| Top State (by revenue) | Maharashtra — ₹1.33 Crore |
+| Top Product Category | T-shirt — 49.98% of total revenue |
+| Order Cancellation Rate | 14.10% |
+| Top Fulfillment Channel | Amazon (69.18% of revenue) |
+| Most Popular Size | M — 22,223 orders |
 
 *(Run `python main.py` and fill these in from the console output — or copy them from `reports/` once generated.)*
 
