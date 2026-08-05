@@ -24,6 +24,21 @@ This project covers:
 
 ---
 
+## 🔑 Key Findings
+
+| Metric | Result |
+|---|---|
+| Total Revenue | ₹[X] |
+| Best-Performing Month | [X] |
+| Top State (by revenue) | [X] |
+| Top Product Category | [X] |
+| Order Cancellation Rate | [X]% |
+| Best Day for Marketing | [X] |
+
+*(Run `python main.py` and fill these in from the console output — or copy them from `reports/` once generated.)*
+
+---
+
 ## 🎯 Business Questions Answered
 
 | # | Business Question |
@@ -40,3 +55,47 @@ This project covers:
 ---
 
 ## 📁 Project Structure
+---
+
+## ⚙️ How to Run
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/snehamishraa28-crypto/amazon-sales-analysis.git
+cd amazon-sales-analysis
+
+# 2. Install dependencies
+pip install -r requirements.txt
+
+# 3. Run the full pipeline
+python main.py
+```
+
+This will clean the data, run the EDA, generate all charts (saved in `outputs/charts/`), and print the business insights report.
+
+---
+
+## 📊 Sample Visualizations
+
+*(Add 2–3 chart images here once uploaded, e.g.)*
+
+---
+
+## 🧰 Tech Stack
+
+- **Python** — pandas, numpy for data processing
+- **Matplotlib & Seaborn** — visualizations
+- **Modular architecture** — separation of concerns (loading, cleaning, EDA, visualization, insights)
+
+---
+
+## 📂 Dataset Source
+
+*(Add where the dataset came from, e.g. Kaggle link)*
+
+---
+
+## 👤 Author
+
+**Sneha Mishra**
+[LinkedIn](https://www.linkedin.com/in/sneha-mishra-8b5416357) | [GitHub](https://github.com/snehamishraa28-crypto)
